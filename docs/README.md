@@ -21,7 +21,7 @@ Choose a section below. The root [README](../README.md) is also the website home
 - [Nozzle contours](running/contours.md)
 - [Postprocessing](running/postprocessing.md)
 - [External flow](running/external-flow.md)
-- [Nozzle design lab](running/lab-guide.md)
+- [Nozzle design lab](https://github.com/mrodrig6/ENGN1700_modules/blob/f4992252ddb1880280975c64f575c32c819ff8d9/supplements/cfd/nozzle/lab-guide.md)
 
 ## Python API
 

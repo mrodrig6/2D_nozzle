@@ -410,7 +410,7 @@ cmd_docs() {
     cat <<EOF
 docs/README.md                 the index of every documentation page
 docs/theory/euler.md           the formulation, the geometry definition and the verification evidence
-docs/running/lab-guide.md      the exercises, and what to report
+https://github.com/mrodrig6/ENGN1700_modules/blob/f4992252ddb1880280975c64f575c32c819ff8d9/supplements/cfd/nozzle/lab-guide.md      the exercises, and what to report
 docs/figures/tikz/             TikZ sources for every figure
 README.md                      the quick start and the API tour
 EOF

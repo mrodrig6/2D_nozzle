@@ -148,7 +148,8 @@ def test_docs_points_at_the_formulation():
     out = run("docs")
     assert out.returncode == 0
     assert "docs/theory/euler.md" in out.stdout
-    assert "docs/running/lab-guide.md" in out.stdout
+    assert "ENGN1700_modules" in out.stdout
+    assert "supplements/cfd/nozzle/lab-guide.md" in out.stdout
 
 
 def test_check_works_from_an_unrelated_directory(tmp_path):
